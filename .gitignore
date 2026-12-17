@@ -1,0 +1,10 @@
+.env
+.venv/
+data/
+__pycache__/
+*.tmp
+*.zip
+_backup_before_per_server/
+_to_delete/
+tests/
+github_token.txt

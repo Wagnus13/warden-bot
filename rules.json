@@ -1,0 +1,28 @@
+{
+  "title": "📜 SERVER RULES",
+  "intro": "Welcome! Breaking the rules gets you warnings, timeouts or bans.",
+  "guidelines_title": "⚖️ **General Guidelines:**",
+  "guidelines": [
+    "Use common sense, not every rule is listed here.",
+    "Staff decisions are final.",
+    "Alts used to dodge a punishment get banned.",
+    "Follow the Discord ToS."
+  ],
+  "show_warnings": true,
+  "rules": [
+    {"emoji": "🤝", "name": "Respect", "text": "Treat everyone with respect. No hate, harassment or slurs, in any language."},
+    {"emoji": "🚫", "name": "Spam", "text": "Don't spam messages, emojis or pings."},
+    {"emoji": "💬", "name": "Content", "text": "Keep it 13+. No flaming or trolling."},
+    {"emoji": "🗣️", "name": "Differences", "text": "Respect other opinions. Keep drama out of the server."},
+    {"emoji": "📢", "name": "Promotion", "text": "No promoting other servers or products, DMs included."},
+    {"emoji": "🔞", "name": "NSFW", "text": "No NSFW, gore or mature content, anywhere."},
+    {"emoji": "🛡️", "name": "Moderation", "text": "Follow staff instructions. Don't mini-mod, report it instead."},
+    {"emoji": "🪪", "name": "Identity", "text": "Appropriate names and avatars only. No impersonation."},
+    {"emoji": "📂", "name": "Channels", "text": "Use each channel for what it's made for."},
+    {"emoji": "💤", "name": "Inactivity", "text": "Inactive members may be removed from time to time."},
+    {"emoji": "🤖", "name": "Bots", "text": "Don't abuse the bots or try to dodge the word filter."}
+  ],
+  "footer": "Moderation Team",
+  "color": "",
+  "banner": ""
+}

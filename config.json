@@ -1,0 +1,62 @@
+{
+  "allowed_guild_ids": [],
+  "avatar_file": "assets/avatar.png",
+  "banner_file": "assets/banner.png",
+  "status": {
+    "type": "watching",
+    "text": "over the server"
+  },
+  "status_label": "Warden",
+  "invite_link": "",
+  "rejoin_link": "",
+  "update_repo": "",
+  "update_branch": "main",
+  "auto_update": false,
+  "dev_guild_id": 0,
+  "dev_channel_name": "bot-errors",
+  "defaults": {
+    "rules_channel_id": 0,
+    "log_channel_id": 0,
+    "verify_channel_id": 0,
+    "bug_channel_id": 0,
+    "help_channel_id": 0,
+    "verified_role_id": 0,
+    "member_role_id": 0,
+    "staff_role_ids": [],
+    "warn_expire_days": 30,
+    "punishments": {
+      "3": "timeout:1h",
+      "5": "timeout:1d"
+    },
+    "severe_punishments": {
+      "1": "timeout:1d",
+      "2": "timeout:3d",
+      "3": "ban"
+    },
+    "filter": {
+      "enabled": true,
+      "words": [],
+      "severe": [],
+      "ignored_channel_ids": [],
+      "light": []
+    },
+    "ping_roles": [],
+    "squad_role_ids": [],
+    "squad_guard_action": "alert",
+    "new_account_days": 7,
+    "new_account_action": "flag",
+    "color": "#9B59FF",
+    "welcome": {
+      "dm": true,
+      "channel_id": 0,
+      "title": "Welcome to {server}, {name}!",
+      "text": "Hey {user}, glad you're here!\n\n**1.** Read the rules in {rules}\n**2.** Verify in {verify}\n**3.** Once you're verified you get the member role and every channel opens up.",
+      "footer": "You're member #{count}",
+      "color": "",
+      "banner": ""
+    },
+    "bug_blocked_ids": [],
+    "bug_role_id": 0,
+    "status_channel_id": 0
+  }
+}

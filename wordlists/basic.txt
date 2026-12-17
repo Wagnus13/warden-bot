@@ -1,0 +1,24 @@
+# Blocked words (example list, swap it for your own)
+# Upload with /filter import, or paste each section with /filter edit.
+# [severe] = severe punishments, [mild] = normal warning, [light] = deleted, no warning.
+# word* also blocks every word that starts with it. Lines starting with # are ignored.
+# Leet (1d10t), dots (i.d.i.o.t), spaces, accents and stretched letters are caught automatically.
+
+[severe]
+# Telling people to kill themselves and sexual content.
+# Severe punishments: 1st = 1 day timeout, 2nd = 3 days, 3rd = ban (change with /config punishment).
+kys
+porn*
+nsfw
+
+[mild]
+# Insults aimed at people. Normal warning: 3 = 1h timeout, 5 = 1 day timeout.
+idiot*
+moron*
+loser*
+stupid
+
+[light]
+# Crude stuff. The message is deleted and they get a reminder, no warning.
+crap
+poop*

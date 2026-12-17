@@ -1,0 +1,29 @@
+{
+  "rules_channel_id": 0,
+  "log_channel_id": 0,
+  "help_channel_id": 0,
+  "bug_channel_id": 0,
+  "welcome_channel_id": 0,
+  "verify_channel_id": 0,
+  "verified_role": "Verified",
+  "member_role": "Member",
+  "staff_roles": [
+    "Admin",
+    "Moderator"
+  ],
+  "ping_roles": [
+    {
+      "role": "Announcement Pings",
+      "label": "Announcements",
+      "emoji": "📢",
+      "description": "Big news about the server"
+    },
+    {
+      "role": "Event Pings",
+      "label": "Events",
+      "emoji": "🎉",
+      "description": "When an event is about to start"
+    }
+  ],
+  "words_file": "wordlists/basic.txt"
+}
